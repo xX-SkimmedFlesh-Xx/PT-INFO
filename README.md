@@ -13,4 +13,6 @@ I'm over 18, feel free to interact or don't based on whatever boundaries you hav
 
 Feel free to take any amount of inspiration from any of my skins. colorpick em for all I care XD I really don't mind lol. All I ask is that u don't like.. pretend to be me or whatever? (IDK why you'd even want to do that anyways.)
 
+Ok that's it cya
+
 <img width="426" height="240" alt="leftist infighting" src="https://github.com/user-attachments/assets/4390c718-8b66-4cc9-b6ba-e53dd63b56bf" />
