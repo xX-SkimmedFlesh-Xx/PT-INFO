@@ -9,6 +9,8 @@ If ur in my friends list plz feel free to come over and cuddle/talk with me any 
 
 I block freely and frequently for any reason, but I usually don't hide. Mostly just to make sure we aren't accidentally sitting together -3-
 
-Feel free to take any amount of inspiration from any of my skins. colorpick em for all I care XD I really don't mind lololol. All I ask is that u don't like.. pretend to be me or whatever? (rlly strange behavior esp if we don't know eachother lol?? IDK why you'd do that anyways.)
+I'm over 18, feel free to interact or don't based on whatever boundaries you have set for yourself. If you're only reading this after we've become friends and you aren't comfortable with that then you're totally free to unfriend me 'n stuff! Remember to stay safe when you're surfing the web!
+
+Feel free to take any amount of inspiration from any of my skins. colorpick em for all I care XD I really don't mind lol. All I ask is that u don't like.. pretend to be me or whatever? (IDK why you'd even want to do that anyways.)
 
 <img width="426" height="240" alt="leftist infighting" src="https://github.com/user-attachments/assets/4390c718-8b66-4cc9-b6ba-e53dd63b56bf" />
